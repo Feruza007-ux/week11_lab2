@@ -1,0 +1,24 @@
+#include <iostream>
+using namespace std;
+#include <vector>
+
+int main() {
+    int size;
+    cout<<"How many element: ";
+    cin>>size;
+    vector<int> numbers(size);
+    for(int i = 0; i < size; i++) {
+        cin>>numbers[i];
+    }
+    int max = numbers[0];
+    int idx = 0;
+    for(int i = 0; i < size; i++) {
+        if(numbers[i] > max) {
+            max = numbers[i];
+            idx = i;
+        }
+    }
+    cout<<"Index is: "<< idx <<endl;
+    return 0;
+
+}
